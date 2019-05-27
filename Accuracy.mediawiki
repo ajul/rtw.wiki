@@ -1,0 +1,16 @@
+== Modifiers ==
+
+{|class = "wikitable"
+! Amount !! Modifier
+| -30 || Target size 500 t
+|-
+| -10 || Secondary battery firing
+|-
+| -20 || Medium guns vs. small DD
+|-
+| -20 || Heavy seas
+|-
+| -20 || Rain
+|-
+| -10 || Local fire control
+|}
