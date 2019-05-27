@@ -13,5 +13,11 @@
 |-
 | -20 || Rain
 |-
-| -10 || Local fire control
+| -10 || Central rangefinder
+|-
+| -20 || 2 ships firing at same target
+|-
+| -30 || 3 ships firing at same target
+|-
+| -10 || Under fire
 |}
